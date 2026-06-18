@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seguimiento de expediente - DGT</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#333;line-height:1.5}
+.header{background:#0065B3;color:#fff;padding:12px 15px}
+.header-content{max-width:900px;margin:0 auto;font-size:15px;font-weight:bold}
+.contenedor{max-width:900px;margin:0 auto;padding:25px 15px}
+h1{font-size:26px;font-weight:400;margin-bottom:5px;color:#0065B3}
+.subtitulo{color:#666;font-size:14px;margin-bottom:20px}
+.barra-azul{width:100%;height:4px;background:#7BC8F5;margin-bottom:25px}
+.caja-estado{background:#E6F2FF;border-left:5px solid #0065B3;padding:20px;margin-bottom:25px}
+.etiqueta{font-size:12px;color:#666;text-transform:uppercase;margin-bottom:5px;font-weight:600;letter-spacing:0.5px}
+.etat-valor{font-size:24px;font-weight:bold;color:#0065B3;margin-bottom:8px}
+.tramite{background:#fff;border:1px solid #ddd;padding:0;margin-bottom:20px}
+.tramite-header{background:#F8F9FA;padding:15px 20px;border-bottom:1px solid #ddd}
+.tramite-header h3{margin:0;font-size:18px;font-weight:600;color:#333}
+.tramite-body{padding:0 20px}
+.paso{padding:18px 0;border-bottom:1px solid #e9ecef}
+.paso:last-child{border-bottom:none}
+.paso-titulo{font-size:16px;font-weight:bold;margin-bottom:5px;color:#333}
+.fecha{color:#666;font-size:14px;margin-bottom:8px}
+.badge{display:inline-block;padding:4px 10px;border-radius:2px;font-size:12px;font-weight:bold;text-transform:uppercase}
+.badge-verde{background:#28a745;color:#fff}
+.badge-naranja{background:#fd7e14;color:#fff}
+.badge-gris{background:#6c757d;color:#fff}
+.info-box{background:#E6F2FF;border:1px solid #7BC8F5;padding:15px;margin-top:25px;border-radius:2px;font-size:14px;color:#004a87}
+@media(max-width:600px){
+.contenedor{padding:20px 12px}
+h1{font-size:22px}
+.etat-valor{font-size:21px}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-content">Dirección General de Tráfico</div>
+</div>
+
+<div class="contenedor">
+  <h1>Seguimiento de expediente</h1>
+  <div class="subtitulo">Solicitante: Pedro Vasquez<br>Nº Expediente: 2026-ESP-473829</div>
+  <div class="barra-azul"></div>
+  
+  <div class="caja-estado">
+    <div class="etiqueta">Estado actual</div>
+    <div class="etat-valor">En fabricación</div>
+    <p>Su permiso se está imprimiendo en la Fábrica Nacional de Moneda y Timbre. Tiempo estimado: 7-10 días hábiles.</p>
+  </div>
+
+  <div class="tramite">
+    <div class="tramite-header">
+      <h3>Historial del trámite</h3>
+    </div>
+    <div class="tramite-body">
+      <div class="paso">
+        <div class="paso-titulo">1. Solicitud presentada</div>
+        <div class="fecha">12/06/2026 - 09:15</div>
+        <span class="badge badge-verde">Completado</span>
+      </div>
+      
+      <div class="paso">
+        <div class="paso-titulo">2. Verificación de documentación</div>
+        <div class="fecha">12/06/2026 - Documentación correcta</div>
+        <span class="badge badge-verde">Completado</span>
+      </div>
+      
+      <div class="paso">
+        <div class="paso-titulo">3. Fabricación del permiso</div>
+        <div class="fecha">En proceso desde el 12/06/2026</div>
+        <span class="badge badge-naranja">En curso</span>
+      </div>
+      
+      <div class="paso">
+        <div class="paso-titulo">4. Envío a la Jefatura Provincial</div>
+        <div class="fecha">Pendiente</div>
+        <span class="badge badge-gris">Pendiente</span>
+      </div>
+      
+      <div class="paso">
+        <div class="paso-titulo">5. Disponible para recogida</div>
+        <div class="fecha">Pendiente</div>
+        <span class="badge badge-gris">Pendiente</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <strong>Información:</strong> Puedes consultar el estado de tu permiso introduciendo el número de expediente en la sede electrónica de la DGT.
+  </div>
+</div>
+</body>
+</html>
